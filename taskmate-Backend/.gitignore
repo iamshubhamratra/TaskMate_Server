@@ -1,0 +1,13 @@
+##dependencies
+node_modules/
+
+##environment variables
+.env
+
+#logging
+**/log/
+# *.log
+
+
+##git push file
+gitmainpush
